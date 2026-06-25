@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/new/prefix1"/>
+    <qresource prefix="/ekdosya">
+        <file>1.png</file>
+        <file>2.png</file>
+        <file>back.jpg</file>
+        <file>kon/konumlar.txt</file>
+    </qresource>
+</RCC>

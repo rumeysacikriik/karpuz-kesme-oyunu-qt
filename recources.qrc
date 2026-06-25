@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/new/prefix1"/>
+    <qresource prefix="/fotograf">
+        <file>1.png</file>
+        <file>2.png</file>
+        <file>back.jpg</file>
+        <file>kon/konumlar.txt</file>
+    </qresource>
+    <qresource prefix="/skor"/>
+</RCC>
